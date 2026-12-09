@@ -648,3 +648,103 @@
   @apply flex-wrap flex-row gap-4 [&_dl]:flex-1 [&_dl]:pr-4 [&_dl:not(:first-child)]:relative [&_dl:not(:first-child)]:before:content-[''] [&_dl:not(:first-child)]:before:absolute [&_dl:not(:first-child)]:before:w-px [&_dl:not(:first-child)]:before:bg-border [&_dl:not(:first-child)]:before:h-full [&_dl:not(:first-child)]:before:-left-4
 }
 
+/*pos*/
+.pos-keypad-key{
+  @apply h-16 rounded-sm bg-primary-light text-primary text-md font-bold hover:bg-primary/10 active:bg-primary/15;
+}
+/* 결제 수단 묶음 — 1~4개: 2열·칸 높이 120 / 5개 이상: 3열·칸 높이 96 (개수 판단은 :has로, 화면에 조건문 없음) */
+.pos-payment-list{
+  @apply grid grid-cols-2 gap-4 [&>*]:h-30 has-[>:nth-child(5)]:grid-cols-3 has-[>:nth-child(5)]:[&>*]:h-24;
+}
+/* 결제 수단 칸(버튼) — .pos-payment-list 안에 <PosButton class="pos-payment-list__item">. 비활성 모양은 Figma에 없어 임시
+   [&>span]: UiButton이 내용을 span으로 감싸서, 그 span 안에서 아이콘·글자를 세로로 쌓음 */
+.pos-payment-list__item{
+  @apply flex flex-col items-start justify-center gap-3 [&>span]:flex [&>span]:flex-col [&>span]:items-start [&>span]:gap-3 [&>span]:max-w-full px-padding-xl rounded-md border border-border bg-background text-md font-bold text-muted cursor-pointer outline-none [&_svg]:size-6 [&_svg]:shrink-0 [&_svg]:text-primary hover:bg-primary-light focus-visible:ring-2 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:bg-disabled disabled:text-disabled-text disabled:[&_svg]:text-disabled-text;
+}
+
+/* 정보 목록 — 라벨–값 줄 묶음 (Figma 「금액 내역」·「결제 정보」·「기타 정보」) — <div class="pos-info-list"> 안에 줄(__item)을 넣음
+   줄 간격은 Figma에서 제각각(4·6·12)이라 class에 안 넣고 화면에서 gap-* (여기 넣으면 @layer 밖이라 못 바꿈) */
+.pos-info-list{
+  @apply flex flex-col;
+}
+/* 라벨–값 한 줄 (Figma SubItem) — <dl class="pos-info-list__item"><dt>라벨</dt><dd>값(금액·결제 유형·메모 등)</dd></dl>
+   라벨 14px 보통 · 금액 14px 굵게, 양 끝 정렬. 빨강·파랑 금액은 dd에 text-danger·text-primary
+   세부 항목(위 줄의 내역)은 --detail, 금액 크게(라벨 위·금액 아래)는 --vertical 추가 */
+.pos-info-list__item{
+  @apply flex items-center justify-between gap-2 text-sm [&>dd]:font-bold;
+}
+/* 금액 크게 (Figma Amount Display) — 라벨 위·금액 아래, 간격 4. 금액 dd에 text-lg(20px) */
+.pos-info-list__item--vertical{
+  @apply flex-col items-start justify-start gap-1;
+}
+/* 세부 항목 — 위 줄의 내역(총 할인금액 아래 기본·상품·전체 할인, 총 결제 금액 아래 이전 결제금액). Figma 28곳 모두 회색 + 들여쓰기 8 */
+.pos-info-list__item--detail{
+  @apply pl-2 text-muted;
+}
+/* 데이터 목록 — 제목·금액·메타가 한 줄에 보이는 행 (Figma OrderDetails·Product Info·Product·OderItem/Static·Payment History)
+   기본형: (위 메타) / 제목 ↔ 금액 / 메타.  상품 상세형: 기본형 + 태그 줄·최초가 취소선·할인 메타·아래 줄(재고+버튼·수량)
+   여백 12는 __item에, 높이(min-h-*)·선과 좌우 여백이 다른 목록(!px-*)은 화면에서. @layer 밖이라 ! 필요. 앞뒤 간격은 기본 16(gap-4, 사용자 지정)
+   <ul class="pos-data-list"><li class="pos-data-list__item">[앞: 체크박스·별] <div class="pos-data-list__item-body">…</div> [뒤: 버튼]</li></ul> */
+.pos-data-list{
+  @apply flex flex-col;
+}
+.pos-data-list__item{
+  @apply flex items-center min-w-0 gap-4 p-3;
+}
+/* 행 안의 em은 색·굵기 구분용 — 기울임 끔 */
+.pos-data-list__item em{
+  @apply not-italic;
+}
+.pos-data-list__item-body{
+  @apply flex flex-col flex-1 min-w-0;
+}
+/* 한 줄 (제목 ↔ 금액, 메타 ↔ 할인 메타, 위 메타). 높이 20 */
+.pos-data-list__item-row{
+  @apply flex items-center justify-between gap-4 min-h-5 min-w-0;
+}
+/* 제목 14px 굵게, 넘치면 … */
+.pos-data-list__item-title{
+  @apply flex-1 min-w-0 truncate text-sm font-bold;
+}
+/* 금액 14px 굵게. 최초가는 span(12px 보통 회색, 취소선은 화면에서 line-through), 최종가는 em */
+.pos-data-list__item-amount{
+  @apply flex items-center gap-1 shrink-0 text-sm font-bold [&>span]:text-xs [&>span]:font-normal [&>span]:text-muted;
+}
+/* 메타 12px 회색. 한 항목 = span 하나(강조할 값만 em), 항목 사이 선(1×12, 좌우 8)은 두 번째 span부터 CSS가 그림 → UiSeparator 안 씀 */
+.pos-data-list__item-meta{
+  @apply flex items-center gap-2 min-w-0 min-h-5 text-xs font-normal text-muted [&>span]:truncate;
+}
+.pos-data-list__item-meta > span + span{
+  @apply relative pl-[9px];
+}
+.pos-data-list__item-meta > span + span::before{
+  content: "";
+  @apply absolute left-0 top-1/2 -translate-y-1/2 w-px h-3 bg-border;
+}
+/* 상품 상세형 — 태그 줄 (Tags size="sm") */
+.pos-data-list__item-tags{
+  @apply flex flex-wrap items-center gap-0.5 mb-0.5;
+}
+/* 상품 상세형 — 아래 줄 (왼쪽 재고 메타, 오른쪽 버튼·수량) */
+.pos-data-list__item-slot{
+  @apply flex items-center justify-between gap-1 mt-2;
+}
+/* 누를 수 있는 행 (결제 내역) — hover 연회색 */
+.pos-data-list__item--clickable{
+  @apply cursor-pointer hover:bg-subtle;
+}
+/* 선택된 행 (결제 내역) — 연파랑 배경 */
+.pos-data-list__item--selected,
+.pos-data-list__item--selected:hover{
+  @apply bg-primary-light;
+}
+/* 체크 행 (분할결제 항목별·환불 선택) — 체크박스 상태를 보고 자동으로: 체크되면 연파랑 배경·radius 8·제목·금액 파랑 / 비활성이면 글자 연회색 */
+.pos-data-list__item:has([data-slot=checkbox][data-state=checked]){
+  @apply rounded-md bg-primary-light;
+}
+.pos-data-list__item:has([data-slot=checkbox][data-state=checked]) :is(.pos-data-list__item-title, .pos-data-list__item-amount){
+  @apply text-primary;
+}
+.pos-data-list__item:has([data-slot=checkbox]:disabled) :is(.pos-data-list__item-title, .pos-data-list__item-amount, .pos-data-list__item-meta){
+  @apply text-disabled-text;
+}
