@@ -2,7 +2,8 @@
   "id": "VariableCollectionId:30:3",
   "name": "semantic",
   "modes": {
-    "30:0": "Mode 1"
+    "30:0": "ERP",
+    "1737:0": "POS"
   },
   "variableIds": [
     "VariableID:31:2",
@@ -79,10 +80,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:4"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:4"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0,
+            "g": 0.48235294222831726,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:24:4",
+          "aliasName": "color/blue/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0,
             "g": 0.48235294222831726,
@@ -108,10 +123,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:3"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:3"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9372549057006836,
+            "g": 0.9686274528503418,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:24:3",
+          "aliasName": "color/blue/50"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9372549057006836,
             "g": 0.9686274528503418,
@@ -137,6 +166,10 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:6"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:6"
         }
       },
       "resolvedValuesByMode": {
@@ -145,6 +178,16 @@
             "r": 0.9803921580314636,
             "g": 0.9803921580314636,
             "b": 0.9803921580314636,
+            "a": 1
+          },
+          "alias": "VariableID:24:6",
+          "aliasName": "color/gray/100"
+        },
+        "1737:0": {
+          "resolvedValue": {
+            "r": 0.9607843160629272,
+            "g": 0.9607843160629272,
+            "b": 0.9686274528503418,
             "a": 1
           },
           "alias": "VariableID:24:6",
@@ -166,10 +209,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:7"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:7"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9215686321258545,
+            "g": 0.9254902005195618,
+            "b": 0.9333333373069763,
+            "a": 1
+          },
+          "alias": "VariableID:24:7",
+          "aliasName": "color/gray/200"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9215686321258545,
             "g": 0.9254902005195618,
@@ -195,10 +252,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:4"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:4"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0,
+            "g": 0.48235294222831726,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:24:4",
+          "aliasName": "color/blue/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0,
             "g": 0.48235294222831726,
@@ -224,10 +295,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:10"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:10"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.4745098054409027,
+            "g": 0.501960813999176,
+            "b": 0.5372549295425415,
+            "a": 1
+          },
+          "alias": "VariableID:24:10",
+          "aliasName": "color/gray/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.4745098054409027,
             "g": 0.501960813999176,
@@ -253,10 +338,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:5"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:5"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:24:5",
+          "aliasName": "color/gray/0"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 1,
             "g": 1,
@@ -282,10 +381,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:9"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:9"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.7333333492279053,
+            "g": 0.7529411911964417,
+            "b": 0.7803921699523926,
+            "a": 1
+          },
+          "alias": "VariableID:24:9",
+          "aliasName": "color/gray/400"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.7333333492279053,
             "g": 0.7529411911964417,
@@ -311,10 +424,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:13"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:13"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9450980424880981,
+            "g": 0.23529411852359772,
+            "b": 0.1921568661928177,
+            "a": 1
+          },
+          "alias": "VariableID:24:13",
+          "aliasName": "color/red/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9450980424880981,
             "g": 0.23529411852359772,
@@ -340,10 +467,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:15"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:15"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0,
+            "g": 0.6274510025978088,
+            "b": 0.2078431397676468,
+            "a": 1
+          },
+          "alias": "VariableID:24:15",
+          "aliasName": "color/green/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0,
             "g": 0.6274510025978088,
@@ -369,10 +510,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:17"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:17"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9529411792755127,
+            "g": 0.4274509847164154,
+            "b": 0,
+            "a": 1
+          },
+          "alias": "VariableID:24:17",
+          "aliasName": "color/orange/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9529411792755127,
             "g": 0.4274509847164154,
@@ -398,10 +553,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:8"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:8"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.8588235378265381,
+            "g": 0.8666666746139526,
+            "b": 0.8784313797950745,
+            "a": 1
+          },
+          "alias": "VariableID:24:8",
+          "aliasName": "color/gray/300"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.8588235378265381,
             "g": 0.8666666746139526,
@@ -427,10 +596,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:11"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:11"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.09803921729326248,
+            "g": 0.125490203499794,
+            "b": 0.1882352977991104,
+            "a": 1
+          },
+          "alias": "VariableID:24:11",
+          "aliasName": "color/gray/900"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.09803921729326248,
             "g": 0.125490203499794,
@@ -456,10 +639,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:10"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:10"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.4745098054409027,
+            "g": 0.501960813999176,
+            "b": 0.5372549295425415,
+            "a": 1
+          },
+          "alias": "VariableID:24:10",
+          "aliasName": "color/gray/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.4745098054409027,
             "g": 0.501960813999176,
@@ -485,10 +682,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:13"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:13"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9450980424880981,
+            "g": 0.23529411852359772,
+            "b": 0.1921568661928177,
+            "a": 1
+          },
+          "alias": "VariableID:24:13",
+          "aliasName": "color/red/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9450980424880981,
             "g": 0.23529411852359772,
@@ -514,10 +725,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:15"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:15"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0,
+            "g": 0.6274510025978088,
+            "b": 0.2078431397676468,
+            "a": 1
+          },
+          "alias": "VariableID:24:15",
+          "aliasName": "color/green/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0,
             "g": 0.6274510025978088,
@@ -543,10 +768,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:5"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:5"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:24:5",
+          "aliasName": "color/gray/0"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 1,
             "g": 1,
@@ -572,10 +811,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:11"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:11"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.09803921729326248,
+            "g": 0.125490203499794,
+            "b": 0.1882352977991104,
+            "a": 1
+          },
+          "alias": "VariableID:24:11",
+          "aliasName": "color/gray/900"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.09803921729326248,
             "g": 0.125490203499794,
@@ -601,10 +854,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:17"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:17"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9529411792755127,
+            "g": 0.4274509847164154,
+            "b": 0,
+            "a": 1
+          },
+          "alias": "VariableID:24:17",
+          "aliasName": "color/orange/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9529411792755127,
             "g": 0.4274509847164154,
@@ -630,10 +897,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:15"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:15"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0,
+            "g": 0.6274510025978088,
+            "b": 0.2078431397676468,
+            "a": 1
+          },
+          "alias": "VariableID:24:15",
+          "aliasName": "color/green/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0,
             "g": 0.6274510025978088,
@@ -659,10 +940,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:17"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:17"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9529411792755127,
+            "g": 0.4274509847164154,
+            "b": 0,
+            "a": 1
+          },
+          "alias": "VariableID:24:17",
+          "aliasName": "color/orange/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9529411792755127,
             "g": 0.4274509847164154,
@@ -688,10 +983,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:13"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:13"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9450980424880981,
+            "g": 0.23529411852359772,
+            "b": 0.1921568661928177,
+            "a": 1
+          },
+          "alias": "VariableID:24:13",
+          "aliasName": "color/red/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9450980424880981,
             "g": 0.23529411852359772,
@@ -717,10 +1026,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:12"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:12"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 1,
+            "g": 0.9372549057006836,
+            "b": 0.9372549057006836,
+            "a": 1
+          },
+          "alias": "VariableID:24:12",
+          "aliasName": "color/red/50"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 1,
             "g": 0.9372549057006836,
@@ -746,10 +1069,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:14"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:14"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9411764740943909,
+            "g": 1,
+            "b": 0.9372549057006836,
+            "a": 1
+          },
+          "alias": "VariableID:24:14",
+          "aliasName": "color/green/50"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9411764740943909,
             "g": 1,
@@ -775,10 +1112,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:16"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:16"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 1,
+            "g": 0.9647058844566345,
+            "b": 0.9098039269447327,
+            "a": 1
+          },
+          "alias": "VariableID:24:16",
+          "aliasName": "color/orange/50"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 1,
             "g": 0.9647058844566345,
@@ -804,10 +1155,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:4"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:4"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0,
+            "g": 0.48235294222831726,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:24:4",
+          "aliasName": "color/blue/500"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0,
             "g": 0.48235294222831726,
@@ -833,10 +1198,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:24:3"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:24:3"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9372549057006836,
+            "g": 0.9686274528503418,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:24:3",
+          "aliasName": "color/blue/50"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9372549057006836,
             "g": 0.9686274528503418,
@@ -862,10 +1241,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:31:8"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:31:8"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.09803921729326248,
+            "g": 0.125490203499794,
+            "b": 0.1882352977991104,
+            "a": 1
+          },
+          "alias": "VariableID:31:8",
+          "aliasName": "text/default"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.09803921729326248,
             "g": 0.125490203499794,
@@ -891,10 +1284,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:32:22"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:32:22"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:32:22",
+          "aliasName": "text/neutral"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 1,
             "g": 1,
@@ -920,10 +1327,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:32:19"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:32:19"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0,
+            "g": 0.48235294222831726,
+            "b": 1,
+            "a": 1
+          },
+          "alias": "VariableID:32:19",
+          "aliasName": "text/brand"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0,
             "g": 0.48235294222831726,
@@ -949,10 +1370,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:32:23"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:32:23"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.7333333492279053,
+            "g": 0.7529411911964417,
+            "b": 0.7803921699523926,
+            "a": 1
+          },
+          "alias": "VariableID:32:23",
+          "aliasName": "text/subtle"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.7333333492279053,
             "g": 0.7529411911964417,
@@ -978,10 +1413,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:32:26"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:32:26"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9450980424880981,
+            "g": 0.23529411852359772,
+            "b": 0.1921568661928177,
+            "a": 1
+          },
+          "alias": "VariableID:32:26",
+          "aliasName": "text/danger"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9450980424880981,
             "g": 0.23529411852359772,
@@ -1007,10 +1456,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:32:27"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:32:27"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0,
+            "g": 0.6274510025978088,
+            "b": 0.2078431397676468,
+            "a": 1
+          },
+          "alias": "VariableID:32:27",
+          "aliasName": "text/success"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0,
             "g": 0.6274510025978088,
@@ -1036,10 +1499,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:32:28"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:32:28"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.9529411792755127,
+            "g": 0.4274509847164154,
+            "b": 0,
+            "a": 1
+          },
+          "alias": "VariableID:32:28",
+          "aliasName": "text/warning"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.9529411792755127,
             "g": 0.4274509847164154,
@@ -1065,10 +1542,24 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:32:20"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:32:20"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": {
+            "r": 0.4745098054409027,
+            "g": 0.501960813999176,
+            "b": 0.5372549295425415,
+            "a": 1
+          },
+          "alias": "VariableID:32:20",
+          "aliasName": "text/muted"
+        },
+        "1737:0": {
           "resolvedValue": {
             "r": 0.4745098054409027,
             "g": 0.501960813999176,
@@ -1094,6 +1585,10 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:5"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:9"
         }
       },
       "resolvedValuesByMode": {
@@ -1101,6 +1596,11 @@
           "resolvedValue": 16,
           "alias": "VariableID:189:5",
           "aliasName": "unit/16"
+        },
+        "1737:0": {
+          "resolvedValue": 32,
+          "alias": "VariableID:189:9",
+          "aliasName": "unit/32"
         }
       },
       "scopes": [
@@ -1118,6 +1618,10 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:7"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:11"
         }
       },
       "resolvedValuesByMode": {
@@ -1125,6 +1629,11 @@
           "resolvedValue": 24,
           "alias": "VariableID:189:7",
           "aliasName": "unit/24"
+        },
+        "1737:0": {
+          "resolvedValue": 40,
+          "alias": "VariableID:189:11",
+          "aliasName": "unit/40"
         }
       },
       "scopes": [
@@ -1142,13 +1651,18 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:9"
-        }
+        },
+        "1737:0": 56
       },
       "resolvedValuesByMode": {
         "30:0": {
           "resolvedValue": 32,
           "alias": "VariableID:189:9",
           "aliasName": "unit/32"
+        },
+        "1737:0": {
+          "resolvedValue": 56,
+          "alias": null
         }
       },
       "scopes": [
@@ -1166,6 +1680,10 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:11"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:17"
         }
       },
       "resolvedValuesByMode": {
@@ -1173,6 +1691,11 @@
           "resolvedValue": 40,
           "alias": "VariableID:189:11",
           "aliasName": "unit/40"
+        },
+        "1737:0": {
+          "resolvedValue": 64,
+          "alias": "VariableID:189:17",
+          "aliasName": "unit/64"
         }
       },
       "scopes": [
@@ -1190,10 +1713,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:2"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:2"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 4,
+          "alias": "VariableID:189:2",
+          "aliasName": "unit/4"
+        },
+        "1737:0": {
           "resolvedValue": 4,
           "alias": "VariableID:189:2",
           "aliasName": "unit/4"
@@ -1214,10 +1746,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:3"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:3"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 8,
+          "alias": "VariableID:189:3",
+          "aliasName": "unit/8"
+        },
+        "1737:0": {
           "resolvedValue": 8,
           "alias": "VariableID:189:3",
           "aliasName": "unit/8"
@@ -1238,10 +1779,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:5"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:5"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 16,
+          "alias": "VariableID:189:5",
+          "aliasName": "unit/16"
+        },
+        "1737:0": {
           "resolvedValue": 16,
           "alias": "VariableID:189:5",
           "aliasName": "unit/16"
@@ -1262,10 +1812,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:6"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:6"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 20,
+          "alias": "VariableID:189:6",
+          "aliasName": "unit/20"
+        },
+        "1737:0": {
           "resolvedValue": 20,
           "alias": "VariableID:189:6",
           "aliasName": "unit/20"
@@ -1286,10 +1845,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:7"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:7"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 24,
+          "alias": "VariableID:189:7",
+          "aliasName": "unit/24"
+        },
+        "1737:0": {
           "resolvedValue": 24,
           "alias": "VariableID:189:7",
           "aliasName": "unit/24"
@@ -1310,10 +1878,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:9"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:9"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 32,
+          "alias": "VariableID:189:9",
+          "aliasName": "unit/32"
+        },
+        "1737:0": {
           "resolvedValue": 32,
           "alias": "VariableID:189:9",
           "aliasName": "unit/32"
@@ -1334,10 +1911,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:188:776"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:188:776"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 2,
+          "alias": "VariableID:188:776",
+          "aliasName": "unit/2"
+        },
+        "1737:0": {
           "resolvedValue": 2,
           "alias": "VariableID:188:776",
           "aliasName": "unit/2"
@@ -1358,10 +1944,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:2"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:2"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 4,
+          "alias": "VariableID:189:2",
+          "aliasName": "unit/4"
+        },
+        "1737:0": {
           "resolvedValue": 4,
           "alias": "VariableID:189:2",
           "aliasName": "unit/4"
@@ -1382,10 +1977,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:3"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:3"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 8,
+          "alias": "VariableID:189:3",
+          "aliasName": "unit/8"
+        },
+        "1737:0": {
           "resolvedValue": 8,
           "alias": "VariableID:189:3",
           "aliasName": "unit/8"
@@ -1406,10 +2010,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:4"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:4"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 12,
+          "alias": "VariableID:189:4",
+          "aliasName": "unit/12"
+        },
+        "1737:0": {
           "resolvedValue": 12,
           "alias": "VariableID:189:4",
           "aliasName": "unit/12"
@@ -1430,10 +2043,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:5"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:5"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 16,
+          "alias": "VariableID:189:5",
+          "aliasName": "unit/16"
+        },
+        "1737:0": {
           "resolvedValue": 16,
           "alias": "VariableID:189:5",
           "aliasName": "unit/16"
@@ -1454,10 +2076,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:2"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:2"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 4,
+          "alias": "VariableID:189:2",
+          "aliasName": "unit/4"
+        },
+        "1737:0": {
           "resolvedValue": 4,
           "alias": "VariableID:189:2",
           "aliasName": "unit/4"
@@ -1478,10 +2109,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:3"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:3"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 8,
+          "alias": "VariableID:189:3",
+          "aliasName": "unit/8"
+        },
+        "1737:0": {
           "resolvedValue": 8,
           "alias": "VariableID:189:3",
           "aliasName": "unit/8"
@@ -1499,10 +2139,15 @@
       "description": "",
       "type": "FLOAT",
       "valuesByMode": {
-        "30:0": 999
+        "30:0": 999,
+        "1737:0": 999
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 999,
+          "alias": null
+        },
+        "1737:0": {
           "resolvedValue": 999,
           "alias": null
         }
@@ -1522,10 +2167,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:188:1181"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:188:1181"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 1,
+          "alias": "VariableID:188:1181",
+          "aliasName": "unit/1"
+        },
+        "1737:0": {
           "resolvedValue": 1,
           "alias": "VariableID:188:1181",
           "aliasName": "unit/1"
@@ -1546,10 +2200,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:188:776"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:188:776"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 2,
+          "alias": "VariableID:188:776",
+          "aliasName": "unit/2"
+        },
+        "1737:0": {
           "resolvedValue": 2,
           "alias": "VariableID:188:776",
           "aliasName": "unit/2"
@@ -1570,10 +2233,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:2"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:2"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 4,
+          "alias": "VariableID:189:2",
+          "aliasName": "unit/4"
+        },
+        "1737:0": {
           "resolvedValue": 4,
           "alias": "VariableID:189:2",
           "aliasName": "unit/4"
@@ -1594,6 +2266,10 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:4"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:7"
         }
       },
       "resolvedValuesByMode": {
@@ -1601,6 +2277,11 @@
           "resolvedValue": 12,
           "alias": "VariableID:189:4",
           "aliasName": "unit/12"
+        },
+        "1737:0": {
+          "resolvedValue": 24,
+          "alias": "VariableID:189:7",
+          "aliasName": "unit/24"
         }
       },
       "scopes": [
@@ -1618,10 +2299,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:188:776"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:188:776"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 2,
+          "alias": "VariableID:188:776",
+          "aliasName": "unit/2"
+        },
+        "1737:0": {
           "resolvedValue": 2,
           "alias": "VariableID:188:776",
           "aliasName": "unit/2"
@@ -1639,10 +2329,15 @@
       "description": "",
       "type": "FLOAT",
       "valuesByMode": {
-        "30:0": 1.600000023841858
+        "30:0": 1.600000023841858,
+        "1737:0": 1.600000023841858
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 1.600000023841858,
+          "alias": null
+        },
+        "1737:0": {
           "resolvedValue": 1.600000023841858,
           "alias": null
         }
@@ -1659,10 +2354,15 @@
       "description": "",
       "type": "FLOAT",
       "valuesByMode": {
-        "30:0": 1.399999976158142
+        "30:0": 1.399999976158142,
+        "1737:0": 1.399999976158142
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 1.399999976158142,
+          "alias": null
+        },
+        "1737:0": {
           "resolvedValue": 1.399999976158142,
           "alias": null
         }
@@ -1682,10 +2382,19 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:4"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:189:4"
         }
       },
       "resolvedValuesByMode": {
         "30:0": {
+          "resolvedValue": 12,
+          "alias": "VariableID:189:4",
+          "aliasName": "unit/12"
+        },
+        "1737:0": {
           "resolvedValue": 12,
           "alias": "VariableID:189:4",
           "aliasName": "unit/12"
@@ -1706,6 +2415,10 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:189:17"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:371:1280"
         }
       },
       "resolvedValuesByMode": {
@@ -1713,6 +2426,11 @@
           "resolvedValue": 64,
           "alias": "VariableID:189:17",
           "aliasName": "unit/64"
+        },
+        "1737:0": {
+          "resolvedValue": 80,
+          "alias": "VariableID:371:1280",
+          "aliasName": "unit/80"
         }
       },
       "scopes": [
@@ -1730,6 +2448,10 @@
         "30:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:371:1280"
+        },
+        "1737:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:517:7056"
         }
       },
       "resolvedValuesByMode": {
@@ -1737,6 +2459,11 @@
           "resolvedValue": 80,
           "alias": "VariableID:371:1280",
           "aliasName": "unit/80"
+        },
+        "1737:0": {
+          "resolvedValue": 104,
+          "alias": "VariableID:517:7056",
+          "aliasName": "unit/104"
         }
       },
       "scopes": [
