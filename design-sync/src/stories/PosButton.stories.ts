@@ -9,7 +9,7 @@ const meta: Meta<typeof PosButton> = {
     docs: {
       description: {
         component: [
-          'POS 전용 버튼. `UiButton`의 기본 색·크기를 끄고 `posButtonVariants`(`markup/components/pos/variants.ts`)의 POS 모양을 입힌다.',
+          'POS 전용 버튼. `UiButton`을 감싸지 않고 직접 만든 버튼으로(2026-12-10), 모양은 전부 `posButtonVariants`(`markup/components/pos/variants.ts`)가 정한다. `as`·`asChild`는 `UiButton`과 같게 지원 (예: `UiDialogClose as-child` 안의 모달 X).',
           'variant 이름은 ERP 버튼과 같다 (primary·secondary·outline·destructive·ghost).',
           '',
           '- **variant·size 기본값이 없다** → 일반 버튼은 항상 둘 다 적는다: `<PosButton variant="primary" size="lg">결제 완료</PosButton>`',

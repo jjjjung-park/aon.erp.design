@@ -1,24 +1,31 @@
 <template>
-  <UiButton
-    :variant="null"
-    :size="uiSize"
-    :class="posButtonVariants({ variant: props.variant, size: props.size, class: props.class })"
+  <Primitive
+    data-slot="button"
+    type="button"
+    :as="as"
+    :as-child="asChild"
+    :class="cn(posButtonVariants({ variant, size }), props.class)"
   >
     <slot />
-  </UiButton>
+  </Primitive>
 </template>
 
 <script setup lang="ts">
+import type { PrimitiveProps } from "reka-ui"
 import type { HTMLAttributes } from "vue"
+import { Primitive } from "reka-ui"
+import { cn } from "@/lib/utils"
 import { posButtonVariants, type PosButtonVariants } from "./variants"
 
-const props = defineProps<{
+// UiButton을 감싸지 않고 직접 만듦(2026-12-10) — 모양은 posButtonVariants가 전부 정함.
+// 감쌌을 때는 UiButton의 같은 이름 size(lg 등) min-w가 붙어서 size를 걸러 넘겨야 했음
+interface Props extends PrimitiveProps {
   variant?: PosButtonVariants["variant"]
   size?: PosButtonVariants["size"]
   class?: HTMLAttributes["class"]
-}>()
+}
 
-// 아이콘 크기일 때만 UiButton에 size를 넘김 → UiButton이 아이콘 버튼에서 span 래퍼를 뺌.
-// 텍스트 크기는 UiButton 쪽 같은 이름(lg 등)의 min-w가 붙지 않게 null 유지
-const uiSize = computed(() => (props.size === "icon" || props.size === "icon-sm" ? props.size : null))
+const props = withDefaults(defineProps<Props>(), {
+  as: "button",
+})
 </script>

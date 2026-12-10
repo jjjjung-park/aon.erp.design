@@ -19,12 +19,14 @@ export const posButtonVariants = cva(
         ghost:
           "text-muted hover:text-default dark:hover:bg-accent/50 disabled:bg-background ",
       },
+      // 아이콘 크기를 버튼이 정할 때(size-* class 없는 svg)만 선 굵기 보정 — 12px 2.8·16px 2.4, 24px는 루시드 기본 2
+      // (class로 size-3·size-4를 준 아이콘은 index.css의 전역 보정이 같은 값을 줌)
       size: {
-        "sm": "h-6 rounded-md px-padding-xs text-xs [&_svg:not([class*='size-'])]:size-3",
-        "md": "h-10 rounded-md px-padding-xs text-md [&_svg:not([class*='size-'])]:size-4",
+        "sm": "h-6 rounded-md px-padding-xs text-xs [&_svg:not([class*='size-'])]:size-3 [&_svg.lucide:not([class*='size-'])]:[stroke-width:calc(var(--shape-stroke-xs)*2)]",
+        "md": "h-10 rounded-md px-padding-xs text-md [&_svg:not([class*='size-'])]:size-4 [&_svg.lucide:not([class*='size-'])]:[stroke-width:calc(var(--shape-stroke-sm)*1.5)]",
         "lg": "h-14 rounded-md px-padding-xs text-md [&_svg:not([class*='size-'])]:size-6",
-        "icon-sm": "size-8 rounded-sm [&_svg:not([class*='size-'])]:size-4 ",
-        "icon": "size-10 rounded-sm [&_svg:not([class*='size-'])]:size-6 ",
+        "icon-sm": "size-8 rounded-sm [&_svg:not([class*='size-'])]:size-4 [&_svg.lucide:not([class*='size-'])]:[stroke-width:calc(var(--shape-stroke-sm)*1.5)]",
+        "icon": "size-10 rounded-sm [&_svg:not([class*='size-'])]:size-6",
       },
     },
 
@@ -52,3 +54,22 @@ export const posToggleVariants = cva(
 )
 
 export type PosToggleVariants = VariantProps<typeof posToggleVariants>
+
+// 카드(흰 상자) variant — 바닥 화면 칸 안의 흰 본문. 테두리 없음
+// 패딩 기본값만 type으로 정하고, 다른 화면은 class로 덮어씀 (PosCard가 cn으로 겹치는 패딩을 정리)
+export const posCardVariants = cva(
+  "flex flex-col min-h-0 rounded-md bg-background",
+  {
+    variants: {
+      type: {
+        wide: "p-6",
+        fix: "px-6 py-3",
+      },
+    },
+    defaultVariants: {
+      type: "wide",
+    },
+  },
+)
+
+export type PosCardVariants = VariantProps<typeof posCardVariants>

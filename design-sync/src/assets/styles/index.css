@@ -657,9 +657,9 @@
   @apply grid grid-cols-2 gap-4 [&>*]:h-30 has-[>:nth-child(5)]:grid-cols-3 has-[>:nth-child(5)]:[&>*]:h-24;
 }
 /* 결제 수단 칸(버튼) — .pos-payment-list 안에 <PosButton class="pos-payment-list__item">. 비활성 모양은 Figma에 없어 임시
-   [&>span]: UiButton이 내용을 span으로 감싸서, 그 span 안에서 아이콘·글자를 세로로 쌓음 */
+   아이콘·글자를 버튼 안에서 바로 세로로 쌓음 (PosButton은 내용을 span으로 감싸지 않음 — 2026-12-10 UiButton 감싸기 없앰) */
 .pos-payment-list__item{
-  @apply flex flex-col items-start justify-center gap-3 [&>span]:flex [&>span]:flex-col [&>span]:items-start [&>span]:gap-3 [&>span]:max-w-full px-padding-xl rounded-md border border-border bg-background text-md font-bold text-muted cursor-pointer outline-none [&_svg]:size-6 [&_svg]:shrink-0 [&_svg]:text-primary hover:bg-primary-light focus-visible:ring-2 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:bg-disabled disabled:text-disabled-text disabled:[&_svg]:text-disabled-text;
+  @apply flex flex-col items-start justify-center gap-3 px-padding-xl rounded-md border border-border bg-background text-md font-bold text-muted cursor-pointer outline-none [&_svg]:size-6 [&_svg]:shrink-0 [&_svg]:text-primary hover:bg-primary-light focus-visible:ring-2 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:bg-disabled disabled:text-disabled-text disabled:[&_svg]:text-disabled-text;
 }
 
 /* 정보 목록 — 라벨–값 줄 묶음 (Figma 「금액 내역」·「결제 정보」·「기타 정보」) — <div class="pos-info-list"> 안에 줄(__item)을 넣음
@@ -747,4 +747,20 @@
 }
 .pos-data-list__item:has([data-slot=checkbox]:disabled) :is(.pos-data-list__item-title, .pos-data-list__item-amount, .pos-data-list__item-meta){
   @apply text-disabled-text;
+}
+
+/* 화면 분할 — 고정 칸 380 + 넓은 칸은 남는 너비만큼 계속 늘어남, 칸 간격 16 (사용자 결정 2026-12-10)
+   Figma 1024×768 주문(넓은 칸 왼쪽)·결제/환불 내역·분할 결제 상세·결제(고정 칸 왼쪽) 모두 고정 칸 380·간격 16
+   고정 칸이 왼쪽이든 오른쪽이든 마크업 순서만 바꾸면 됨:
+   <div class="pos-split"><div class="pos-split__wide">…</div><div class="pos-split__fix">…</div></div>
+   높이: 부모(화면 루트)가 세로 flex이고 높이가 정해져 있으면 남은 높이를 채움. 칸도 세로 flex라 안의 목록에 flex-1 min-h-0을 주면 그 목록만 스크롤
+   칸 안 간격(제목 줄–흰 상자 8, 상자–상자 9, 상자–버튼 10으로 Figma 제각각)은 화면에서 gap-* (@layer 밖이라 여기 넣으면 못 바꿈) */
+.pos-split{
+  @apply flex flex-1 min-h-0 gap-4;
+}
+.pos-split__fix{
+  @apply flex flex-col w-95 shrink-0 min-h-0;
+}
+.pos-split__wide{
+  @apply flex flex-col flex-1 min-w-0 min-h-0;
 }

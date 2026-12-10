@@ -4,9 +4,10 @@
       <div class="flex flex-col mt-2">
         <div class="flex items-start gap-4">
           <!--  상태 아이콘  -->
-          <p :class="['flex items-center justify-center shrink-0 size-12 rounded-full', status === 'error' ? 'bg-danger-light text-danger' : 'bg-primary-light text-primary']">
+          <p :class="['flex items-center justify-center shrink-0 size-12 rounded-full', iconClassMap[status]]">
             <LucideTriangleAlert v-if="status === 'error'" class="size-6" />
-            <LucideCheck v-else class="size-6" />
+            <LucideCheck v-else-if="status === 'confirm'" class="size-6" />
+            <LucideCheckCheck v-else class="size-6" />
           </p>
 
           <div class="flex flex-col flex-1 min-w-0 gap-2">
@@ -28,7 +29,7 @@ import PosModalBase from "./PosModalBase.vue"
 withDefaults(
   defineProps<{
     title?: string
-    status?: "success" | "error"
+    status?: "success" | "error" | "confirm"
     closable?: boolean
   }>(),
   {
@@ -37,4 +38,11 @@ withDefaults(
   },
 )
 const open = defineModel<boolean>("open", { default: false })
+
+// 상태별 아이콘 원 색 — 디자인 Figma 「성공/실패/확인」 모달(2026-12-10)
+const iconClassMap = {
+  success: "bg-success-light text-success",
+  error: "bg-danger-light text-danger",
+  confirm: "bg-primary-light text-primary",
+}
 </script>
