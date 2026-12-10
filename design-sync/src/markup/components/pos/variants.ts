@@ -39,7 +39,7 @@ export type PosButtonVariants = VariantProps<typeof posButtonVariants>
 export const posToggleVariants = cva(
   "px-0 min-w-0 transition-all cursor-pointer shrink-0 outline-none disabled:pointer-events-none disabled:opacity-100 disabled:bg-disabled disabled:border-0 disabled:text-disabled-text focus-visible:ring-[2px] " +
   "bg-background border border-border text-muted shadow-xs hover:bg-background hover:border-primary hover:text-primary active:bg-primary-light active:border-primary active:text-primary " +
-  "data-[state=on]:border-transparent data-[state=on]:bg-primary-light data-[state=on]:text-primary data-[state=on]:hover:border-primary  data-[state=on]:active:border-primary",
+  "data-[state=on]:border-primary data-[state=on]:bg-primary-light data-[state=on]:text-primary data-[state=on]:hover:bg-background  data-[state=on]:active:border-primary",
   {
     variants: {
       size: {
