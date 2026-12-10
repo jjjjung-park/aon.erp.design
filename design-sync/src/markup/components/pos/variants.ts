@@ -55,19 +55,19 @@ export const posToggleVariants = cva(
 
 export type PosToggleVariants = VariantProps<typeof posToggleVariants>
 
-// 카드(흰 상자) variant — 바닥 화면 칸 안의 흰 본문. 테두리 없음
-// 패딩 기본값만 type으로 정하고, 다른 화면은 class로 덮어씀 (PosCard가 cn으로 겹치는 패딩을 정리)
+// 카드(흰 상자) variant — 바닥 화면 칸 안의 흰 본문. 테두리 없음, 칸을 채움(flex-1)
+// 패딩 기본값만 size로 정하고(lg 넓은 칸 · sm 고정 칸), 다른 화면은 class로 덮어씀 (PosCard가 cn으로 겹치는 패딩을 정리)
 export const posCardVariants = cva(
-  "flex flex-col min-h-0 rounded-md bg-background",
+  "flex flex-col flex-1 min-h-0 rounded-md bg-background",
   {
     variants: {
-      type: {
-        wide: "p-6",
-        fix: "px-6 py-3",
+      size: {
+        lg: "p-6",
+        sm: "px-6 py-3",
       },
     },
     defaultVariants: {
-      type: "wide",
+      size: "lg",
     },
   },
 )

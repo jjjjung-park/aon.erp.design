@@ -16,7 +16,7 @@ const meta: Meta = {
           '',
           '```html',
           '<ul class="pos-data-list">',
-          '  <li class="pos-data-list__item border-b border-border">',
+          '  <li class="pos-data-list__item">',
           '    <!-- 앞: 체크박스·별 (있을 때만) -->',
           '    <div class="pos-data-list__item-body">',
           '      <div class="pos-data-list__item-tags">',
@@ -44,7 +44,7 @@ const meta: Meta = {
           '```',
           '',
           '- 이름은 BEM: 블록 `.pos-data-list` → 행 `__item` → 행 안 부품 `__item-body`·`__item-row`·`__item-title`·`__item-amount`·`__item-meta`·`__item-tags`·`__item-slot` → 변형 `__item--clickable`·`__item--selected`. 모두 `index.css` 맨 끝 `/*pos*/` 블록',
-          '- `__item`: 여백 12(`p-3`)와 앞·본문·뒤 사이 간격 16(`gap-4`)이 class에 들어 있다. class가 `@layer` 밖이라 화면에서 바꾸려면 `!px-4`·`!gap-3`처럼 `!`를 붙인다',
+          '- `__item`: **위아래 여백 12(`py-3`) + 아래 선(마지막 행은 선 없음)**과 앞·본문·뒤 사이 간격 16(`gap-4`)이 class에 들어 있다 (2026-12-10 사용자 erp-fe 수정 반영 — 전엔 여백 12 사방·선은 화면에서). 좌우 여백은 class에 없어서 화면에서 `px-4`처럼 그냥 주면 되고, class에 있는 값(간격·선)을 바꿀 때만 `@layer` 밖이라 `!gap-3`·`!border-b-0`처럼 `!`를 붙인다',
           '- `__item-row`: 한 줄(높이 20, 양 끝 정렬) — 좌우 두 덩어리를 놓는 줄. 메타가 혼자인 줄은 감싸지 않아도 된다(`__item-meta`에 높이 20)',
           '- `__item-title` 14px 굵게(넘치면 …) / `__item-amount` 14px 굵게. 최초가는 `<span class="caption text-muted line-through">`, 최종가는 `<em class="font-bold">`. 행 안의 `em`은 class가 기울임을 끄므로 `not-italic`을 안 붙인다',
           '- `__item-meta` 12px 회색. **한 항목 = `span` 하나**, 강조할 값만 `em`(`<span>기본 할인 <em class="text-danger">20%</em></span>`). 항목 사이 선은 두 번째 `span`부터 CSS가 그려서 `UiSeparator`를 안 쓴다 — 항목이 `v-if`로 빠져도 선만 남지 않음',
@@ -52,7 +52,7 @@ const meta: Meta = {
           '- `__item-slot`: 아래 줄(위와 간격 8). 뒤쪽 버튼 묶음은 이 class 말고 `<div class="flex gap-2">`',
           '- 결제 내역: 윗줄 오른쪽에 상태 태그(교환 `bg-[#FFF8D3] text-[#F7860D]`, 환불 `bg-danger-light text-danger`), 아래 줄 오른쪽에 환급·교환 메타. 오른쪽 메타는 `shrink-0`으로 두어 왼쪽 상품명이 먼저 …로 줄게 한다',
           '- 상태: `__item--clickable`(hover 연회색), `__item--selected`(연파랑 배경 — 결제 내역). 체크 행은 class 없이 체크박스 상태를 보고 자동으로 — 체크되면 연파랑 배경·radius 8·제목·금액 파랑, 비활성이면 글자 연회색',
-          '- **높이·선·좌우 여백 예외는 화면에서** — 높이는 `min-h-*`(장바구니·상품 검색·결제 내역 `min-h-26`, 상세 상품·결제 수단·보류 주문·체크 행 `min-h-20`), 좌우 여백은 Figma 화면대로 보류 주문·체크 행 `!px-4`, 결제 수단 `!px-0`(나머지는 12). 선은 `border-b border-border`',
+          '- **높이·선·좌우 여백 예외는 화면에서** — 높이는 `min-h-*`(장바구니·상품 검색·결제 내역 `min-h-26`, 상세 상품·결제 수단·보류 주문·체크 행 `min-h-20`), 좌우 여백은 기본 0이고 Figma 화면대로 보류 주문·체크 행만 `!px-4`(칸 좌우 여백은 감싸는 `PosCard`가 줌). 선은 기본으로 들어 있음',
           '- 체크 행은 ERP 규칙대로 `UiLabel`로 감싸서 행 어디를 눌러도 체크된다',
           '- 앞뒤 부품은 기존 컴포넌트: 체크박스 `UiCheckbox`, 별 `PosToggle type="favorite"`(컴포넌트 크기 24), 증정품·담기 `PosToggle`(켜기/끄기), 버튼 `PosButton`, 수량 `PosQuantity`',
           '- Figma 확인 필요: 사은품·시즌 상품 태그 색이 토큰에 없음(hex 그대로), 체크박스 Large 크기 코드에 없음, 결제 내역 위 메타 간격 6(결제 수단은 4)',
@@ -115,7 +115,7 @@ export const Search: Story = {
     },
     template: `
       <ul class="pos-data-list w-[672px] p-6 box-content">
-        <li v-for="(item, index) in favoriteList" :key="index" class="pos-data-list__item min-h-26 border-b border-border">
+        <li v-for="(item, index) in favoriteList" :key="index" class="pos-data-list__item min-h-26">
           <PosToggle v-model="favoriteList[index]" type="favorite" />
           ${productBody()}
           <div class="flex gap-2">
@@ -138,7 +138,7 @@ export const Cart: Story = {
     },
     template: `
       <ul class="pos-data-list w-[556px] p-6 box-content">
-        <li v-for="(item, index) in quantityList" :key="index" class="pos-data-list__item min-h-26 border-b border-border">
+        <li v-for="(item, index) in quantityList" :key="index" class="pos-data-list__item min-h-26">
           ${productBody(`
             <div class="pos-data-list__item-slot">
               <p class="pos-data-list__item-meta">
@@ -164,7 +164,7 @@ export const Detail: Story = {
   render: () => ({
     template: `
       <ul class="pos-data-list w-[552px] p-6 box-content">
-        <li class="pos-data-list__item min-h-20 border-b border-border">
+        <li class="pos-data-list__item min-h-20">
           <div class="pos-data-list__item-body">
             <div class="pos-data-list__item-row">
               <p class="pos-data-list__item-title">Thermal Insulated Gloves</p>
@@ -173,7 +173,7 @@ export const Detail: Story = {
             <p class="pos-data-list__item-meta"><span>Small, Red</span><span>3개</span></p>
           </div>
         </li>
-        <li class="pos-data-list__item min-h-20 border-b border-border">
+        <li class="pos-data-list__item min-h-20">
           <div class="pos-data-list__item-body">
             ${tags}
             <div class="pos-data-list__item-row">
@@ -224,7 +224,7 @@ export const Payment: Story = {
   render: () => ({
     template: `
       <ul class="pos-data-list w-[486px] p-6 box-content">
-        <li class="pos-data-list__item min-h-20 !px-0 border-b border-border">
+        <li class="pos-data-list__item min-h-20">
           <div class="pos-data-list__item-body">
             <p class="pos-data-list__item-meta"><span>25.12.31 13:30:59</span></p>
             <div class="pos-data-list__item-row">
@@ -264,7 +264,7 @@ export const History: Story = {
         <li
           v-for="(item, index) in historyList"
           :key="index"
-          :class="['pos-data-list__item pos-data-list__item--clickable min-h-26 border-b border-border', { 'pos-data-list__item--selected': selectValue === index }]"
+          :class="['pos-data-list__item pos-data-list__item--clickable min-h-26', { 'pos-data-list__item--selected': selectValue === index }]"
           @click="selectValue = index"
         >
           <div class="pos-data-list__item-body">
@@ -295,7 +295,7 @@ export const Hold: Story = {
     components: { PosButton },
     template: `
       <ul class="pos-data-list w-[432px] p-6 box-content">
-        <li class="pos-data-list__item min-h-20 !px-4 border-b border-border">
+        <li class="pos-data-list__item min-h-20 !px-4">
           <div class="pos-data-list__item-body">
             <div class="pos-data-list__item-row">
               <p class="pos-data-list__item-title">Alpine Trekking Boots 외 3건</p>

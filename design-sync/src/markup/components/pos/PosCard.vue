@@ -1,5 +1,5 @@
 <template>
-  <div :class="cn(posCardVariants({ type: props.type }), props.class)">
+  <div :class="cn(posCardVariants({ size: props.size }), props.class)">
     <slot />
   </div>
 </template>
@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils"
 import { posCardVariants, type PosCardVariants } from "./variants"
 
 const props = defineProps<{
-  type?: PosCardVariants["type"]
+  size?: PosCardVariants["size"]
   class?: HTMLAttributes["class"]
 }>()
 </script>

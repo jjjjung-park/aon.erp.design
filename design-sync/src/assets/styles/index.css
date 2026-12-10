@@ -683,13 +683,13 @@
 }
 /* 데이터 목록 — 제목·금액·메타가 한 줄에 보이는 행 (Figma OrderDetails·Product Info·Product·OderItem/Static·Payment History)
    기본형: (위 메타) / 제목 ↔ 금액 / 메타.  상품 상세형: 기본형 + 태그 줄·최초가 취소선·할인 메타·아래 줄(재고+버튼·수량)
-   여백 12는 __item에, 높이(min-h-*)·선과 좌우 여백이 다른 목록(!px-*)은 화면에서. @layer 밖이라 ! 필요. 앞뒤 간격은 기본 16(gap-4, 사용자 지정)
+   __item 기본 = 위아래 여백 12 + 아래 선(마지막 행은 선 없음) — 사용자 erp-fe 수정 반영 2026-12-10. 좌우 여백·높이(min-h-*)는 화면에서(px-*는 겹치는 값이 없어 ! 없이 됨). 선을 빼려면 !border-b-0 (@layer 밖이라 ! 필요). 앞뒤 간격은 기본 16(gap-4, 사용자 지정)
    <ul class="pos-data-list"><li class="pos-data-list__item">[앞: 체크박스·별] <div class="pos-data-list__item-body">…</div> [뒤: 버튼]</li></ul> */
 .pos-data-list{
   @apply flex flex-col;
 }
 .pos-data-list__item{
-  @apply flex items-center min-w-0 gap-4 p-3;
+  @apply flex items-center min-w-0 gap-4 py-3 last:border-b-0 border-b border-border;
 }
 /* 행 안의 em은 색·굵기 구분용 — 기울임 끔 */
 .pos-data-list__item em{
@@ -725,9 +725,9 @@
 .pos-data-list__item-tags{
   @apply flex flex-wrap items-center gap-0.5 mb-0.5;
 }
-/* 상품 상세형 — 아래 줄 (왼쪽 재고 메타, 오른쪽 버튼·수량) */
+/* 상품 상세형 — 아래 줄 (왼쪽 재고 메타, 오른쪽 버튼·수량). 마지막 div는 항상 오른쪽 끝(왼쪽 메타가 없어도) */
 .pos-data-list__item-slot{
-  @apply flex items-center justify-between gap-1 mt-2;
+  @apply flex items-center justify-between gap-1 mt-2 [&_div:last-child]:ml-auto;
 }
 /* 누를 수 있는 행 (결제 내역) — hover 연회색 */
 .pos-data-list__item--clickable{
