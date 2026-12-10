@@ -8,7 +8,7 @@
     </template>
     <!--  탭 + 오른쪽 버튼  -->
     <template v-else>
-      <LineTabs :tab-list="tabList.map(item => ({ ...item, active: item.value === tabValue }))" @change="changeTab" />
+      <LineTabs :tab-list="tabList.map(item => ({ ...item, active: item.value === tabValue }))" @change="changeTab" class="bg-transparent"/>
 
     </template>
     <div v-if="$slots.default" class="flex items-center gap-1">

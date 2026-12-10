@@ -33,7 +33,7 @@ withDefaults(
     closable?: boolean
   }>(),
   {
-    status: "success",
+    status: "confirm",
     closable: true,
   },
 )

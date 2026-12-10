@@ -17,7 +17,7 @@ export const posButtonVariants = cva(
         secondary:
           "bg-primary-light border-primary/20 border text-primary shadow-xs hover:border-primary active:bg-primary/15",
         ghost:
-          "text-muted hover:text-default dark:hover:bg-accent/50 disabled:bg-background ",
+          "text-muted hover:text-default dark:hover:bg-accent/50 disabled:bg-background disabled:bg-transparent",
       },
       // 아이콘 크기를 버튼이 정할 때(size-* class 없는 svg)만 선 굵기 보정 — 12px 2.8·16px 2.4, 24px는 루시드 기본 2
       // (class로 size-3·size-4를 준 아이콘은 index.css의 전역 보정이 같은 값을 줌)
