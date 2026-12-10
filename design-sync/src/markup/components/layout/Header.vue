@@ -1,14 +1,16 @@
 <template>
-  <header class="flex h-10 shrink-0 items-center w-full px-5 gap-3 bg-background border-b-1 border-border">
-    <UiSidebarTrigger :icon="!open?ArrowRight:ArrowLeft" variant="outline" size="icon-sm" class=""/>
+  <header :class="['flex h-10 shrink-0 items-center w-full px-5 gap-3 bg-background border-b-1 border-border', props.class]">
+    <UiSidebarTrigger v-if="!isPos" :icon="!open?ArrowRight:ArrowLeft" variant="outline" size="icon-sm" class=""/>
 
     <div class="flex items-center justify-between w-full">
-      <!--  브랜드가 단건일때    -->
-      <!--      <div class="flex gap-2 items-center">
+      <!--  브랜드가 단건 / 포스일 때    -->
+      <div v-if="isPos" class="flex gap-2 items-center">
         <span class="truncate">thisisneverthat</span>
-      </div>-->
+        <UiSeparator orientation="vertical" size="sm"/>
+        <span class="text-xs font-bold">성수 팝업</span>
+      </div>
       <!--  브랜드 여러건일때 /  셀렉트 사이즈 변경 w-60 > w-80    -->
-      <ComboboxTag class="w-80" :placeholder="'브랜드를 선택해 주세요'" :list-item="brands" v-model:selectValueSingle="selectBrand">
+      <ComboboxTag v-else class="w-80" :placeholder="'브랜드를 선택해 주세요'" :list-item="brands" v-model:selectValueSingle="selectBrand">
         <template #list-item="{item}">
           <div class="group size-full flex gap-2 items-center">
             <span class="truncate">{{ item.label }}</span>
@@ -69,8 +71,13 @@ import {ArrowRight, ArrowLeft} from 'lucide-vue-next';
 import {useSidebar} from "@/ui/sidebar";
 import ComboboxTag from "@/markup/components/select/ComboboxTag.vue";
 import PushAlert from "@/markup/components/sheet/PushAlert.vue";
+import type {HTMLAttributes} from "vue";
 
-const {open} = useSidebar();
+const props = defineProps<{
+  isPos?: boolean
+  class?: HTMLAttributes['class']
+}>()
+const {open} =  props.isPos ? { open: ref(false) } : useSidebar()
 
 const brands = [
   {label:'THISISNEVERTHAT', value:'thisisneverthat'},

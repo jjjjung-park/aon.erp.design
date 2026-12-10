@@ -224,14 +224,22 @@ const preview: Preview = {
         const categoryOrder = ['Foundation', '기초', 'UI 패턴', '레이아웃']
         if (a.title === '소개') return -1
         if (b.title === '소개') return 1
-        const [aCat, aItem] = a.title.split('/')
-        const [bCat, bItem] = b.title.split('/')
+        const [aCat, aItem, aSub] = a.title.split('/')
+        const [bCat, bItem, bSub] = b.title.split('/')
         const aCatIdx = categoryOrder.indexOf(aCat)
         const bCatIdx = categoryOrder.indexOf(bCat)
         if (aCatIdx !== bCatIdx) {
           if (aCatIdx === -1) return 1
           if (bCatIdx === -1) return -1
           return aCatIdx - bCatIdx
+        }
+        // POS는 한 단계 더 깊다 (POS/기초/Button) — 두 번째 칸을 카테고리 순서(기초 > UI 패턴 > 레이아웃 > 템플릿)로 정렬하고, 그 안에서 이름순
+        if (aCat === 'POS' && bCat === 'POS') {
+          const posCategoryOrder = ['기초', 'UI 패턴', '레이아웃', '템플릿']
+          const aSubIdx = posCategoryOrder.indexOf(aItem)
+          const bSubIdx = posCategoryOrder.indexOf(bItem)
+          if (aSubIdx !== bSubIdx) return aSubIdx - bSubIdx
+          return (aSub ?? '').localeCompare(bSub ?? '', 'ko')
         }
         return aItem.localeCompare(bItem, 'ko')
       },
